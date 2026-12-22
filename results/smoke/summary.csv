@@ -1,0 +1,6 @@
+﻿n,alpha,algorithm,runs,successes,success_rate,mean_evaluations,mean_success_evaluations,mean_best_fraction
+10,3.0,ga_full,1,1,1.0,32,32,1.0
+10,3.0,ga_no_crossover,1,1,1.0,49,49,1.0
+10,3.0,ga_no_restarts,1,1,1.0,20,20,1.0
+10,3.0,ga_offspring_only,1,1,1.0,26,26,1.0
+10,3.0,random_search,1,1,1.0,23,23,1.0

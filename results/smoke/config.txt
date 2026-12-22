@@ -1,0 +1,15 @@
+{
+  "mode": "smoke",
+  "base_seed": 20261221,
+  "sizes": [
+    10
+  ],
+  "alphas": [
+    3.0
+  ],
+  "instances": 1,
+  "repeats": 1,
+  "budget_coeff": 5,
+  "population": 10,
+  "restarts": 2
+}

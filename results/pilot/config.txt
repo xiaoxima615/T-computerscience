@@ -1,0 +1,17 @@
+{
+  "mode": "pilot",
+  "base_seed": 20261222,
+  "sizes": [
+    20,
+    40
+  ],
+  "alphas": [
+    3.0,
+    4.2
+  ],
+  "instances": 3,
+  "repeats": 5,
+  "budget_coeff": 5,
+  "population": 50,
+  "restarts": 5
+}
